@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloads - ODS Technologies</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+        
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #00d4ff;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+        
+        .logo span {
+            color: #ffffff;
+        }
+        
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #00d4ff;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+        
+        .download-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        
+        .download-card:hover {
+            transform: translateY(-5px);
+            border-color: #00d4ff;
+        }
+        
+        .download-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .download-title {
+            font-size: 28px;
+            color: #00d4ff;
+        }
+        
+        .download-version {
+            background: #00ff88;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .download-description {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        
+        .download-meta {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .meta-label {
+            color: #666;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+        
+        .meta-value {
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            padding: 15px 50px;
+            background: linear-gradient(90deg, #00d4ff, #00ff88);
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
+        }
+        
+        .download-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .features-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .features-list li {
+            padding: 8px 0;
+            color: #aaa;
+            display: flex;
+            align-items: center;
+        }
+        
+        .features-list li::before {
+            content: "✓";
+            color: #00ff88;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        footer {
+            background: #0a0a0a;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+        
+        footer p {
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">ODS <span>Technologies</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="downloads.html">Downloads</a>
+            <a href="apis.html">API</a>
+            <a href="info.html">About</a>
+            <a href="license.html">License</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Downloads</h1>
+        <p class="subtitle">Download ODS Technologies software and tools</p>
+
+        <div class="download-card">
+            <div class="download-icon">⚙️</div>
+            <div class="download-header">
+                <span class="download-title">ODS-Compiler</span>
+                <span class="download-version">v1.0.0</span>
+            </div>
+            <p class="download-description">
+                ODS-Compiler is a powerful development tool that allows you to compile custom operating systems based on the ODS 1.0 Open Disc Source kernel. Create your own OS with ease using our comprehensive compilation toolkit.
+            </p>
+            <ul class="features-list">
+                <li>Compile OS kernels based on ODS 1.0</li>
+                <li>Built-in system templates</li>
+                <li>Customizable build configurations</li>
+                <li>Debug and test your OS</li>
+                <li>Export to ISO and USB images</li>
+            </ul>
+            <div class="download-meta">
+                <div class="meta-item">
+                    <span class="meta-label">File Type</span>
+                    <span class="meta-value">MSI Installer</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Size</span>
+                    <span class="meta-value">~45 MB</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Requirements</span>
+                    <span class="meta-value">Windows 10/11</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">License</span>
+                    <span class="meta-value">MIT</span>
+                </div>
+            </div>
+            <a href="downloads/ODS-Compiler1.0.0.zip" class="download-btn" download>Download ZIP Installer</a>
+        </div>
+
+        <div class="download-card">
+            <div class="download-icon">📦</div>
+            <div class="download-header">
+                <span class="download-title">ODS 1.0 Kernel Source</span>
+                <span class="download-version">v1.0.0</span>
+            </div>
+            <p class="download-description">
+                Complete source code of the ODS 1.0 kernel. Build from source or contribute to the development.
+            </p>
+            <div class="download-meta">
+                <div class="meta-item">
+                    <span class="meta-label">File Type</span>
+                    <span class="meta-value">ZIP Archive</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Size</span>
+                    <span class="meta-value">~12 MB</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">License</span>
+                    <span class="meta-value">MIT</span>
+                </div>
+            </div>
+            <a href="downloads/ODS-Kernel-1.0.0.zip" class="download-btn" download>Download Source</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 ODS Technologies. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

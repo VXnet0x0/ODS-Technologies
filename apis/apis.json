@@ -1,0 +1,48 @@
+{
+    "name": "ODS Technologies API",
+    "version": "1.0.0",
+    "description": "API endpoints for ODS Technologies software and services",
+    "baseUrl": "https://vsnet0x0.github.io/ODS-Technologies/apis",
+    "apis": [{
+            "name": "Authentication API",
+            "endpoint": "/auth.js",
+            "description": "User authentication and authorization services",
+            "methods": ["POST", "GET"],
+            "status": "active"
+        },
+        {
+            "name": "ASC API",
+            "endpoint": "/asc.js",
+            "description": "Application Source Code management and retrieval",
+            "methods": ["GET", "POST", "PUT", "DELETE"],
+            "status": "active"
+        },
+        {
+            "name": "Search API",
+            "endpoint": "/search.js",
+            "description": "Search functionality for ODS software and documentation",
+            "methods": ["GET", "POST"],
+            "status": "active"
+        },
+        {
+            "name": "Update API",
+            "endpoint": "/update.js",
+            "description": "Software update checking and delivery system",
+            "methods": ["GET", "POST"],
+            "status": "active"
+        }
+    ],
+    "authentication": {
+        "type": "API Key",
+        "header": "X-API-Key"
+    },
+    "rateLimit": {
+        "requests": 100,
+        "period": "minute"
+    },
+    "documentation": "https://vsnet0x0.github.io/ODS-Technologies/docs",
+    "contact": {
+        "email": "support@ods-technologies.dev",
+        "website": "https://ods-technologies.dev"
+    }
+}

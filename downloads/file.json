@@ -1,0 +1,64 @@
+{
+    "downloads": [{
+            "id": "ods-compiler",
+            "name": "ODS-Compiler",
+            "version": "1.0.0",
+            "description": "Compile OS systems based on ODS 1.0 Open Disc Source kernel",
+            "file": {
+                "type": "msi",
+                "name": "ODS-Compiler-1.0.0.msi",
+                "size": 47185920,
+                "sizeFormatted": "~45 MB",
+                "checksum": "SHA256:placeholder"
+            },
+            "requirements": {
+                "os": "Windows 10/11",
+                "architecture": "x64",
+                "diskSpace": "500 MB",
+                "memory": "4 GB RAM"
+            },
+            "features": [
+                "Compile OS kernels based on ODS 1.0",
+                "Built-in system templates",
+                "Customizable build configurations",
+                "Debug and test your OS",
+                "Export to ISO and USB images"
+            ],
+            "releaseDate": "2024-01-15",
+            "downloadUrl": "/downloads/ODS-Compiler-1.0.0.msi",
+            "mirrorUrls": [
+                "https://vsnet0x0.github.io/ODS-Technologies/downloads/ODS-Compiler1.0.0.zip"
+            ],
+            "license": "MIT",
+            "developer": "ODS Technologies"
+        },
+        {
+            "id": "ods-kernel-source",
+            "name": "ODS 1.0 Kernel Source",
+            "version": "1.0.0",
+            "description": "Complete source code of the ODS 1.0 kernel",
+            "file": {
+                "type": "zip",
+                "name": "ODS-Kernel-1.0.0.zip",
+                "size": 12582912,
+                "sizeFormatted": "~12 MB",
+                "checksum": "SHA256:placeholder"
+            },
+            "requirements": {
+                "os": "Windows/Linux/macOS",
+                "buildTools": "GCC/Clang"
+            },
+            "features": [
+                "Full kernel source code",
+                "Build scripts and Makefiles",
+                "Documentation",
+                "Example projects"
+            ],
+            "releaseDate": "2024-01-10",
+            "downloadUrl": "/downloads/ODS-Kernel-1.0.0.zip",
+            "license": "MIT",
+            "developer": "ODS Technologies"
+        }
+    ],
+    "lastUpdated": "2024-01-15T00:00:00Z"
+}

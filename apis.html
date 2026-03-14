@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - ODS Technologies</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+        
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #00d4ff;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+        
+        .logo span {
+            color: #ffffff;
+        }
+        
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #00d4ff;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+        
+        .api-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        
+        .api-card:hover {
+            transform: translateY(-3px);
+            border-color: #00d4ff;
+        }
+        
+        .api-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .api-name {
+            font-size: 22px;
+            color: #00d4ff;
+        }
+        
+        .api-method {
+            background: #00ff88;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        
+        .api-method.post {
+            background: #3498db;
+            color: #fff;
+        }
+        
+        .api-method.put {
+            background: #f39c12;
+            color: #fff;
+        }
+        
+        .api-method.delete {
+            background: #e74c3c;
+            color: #fff;
+        }
+        
+        .api-description {
+            color: #aaa;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .api-endpoint {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            color: #00ff88;
+            font-size: 14px;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        
+        .status-badge.active {
+            background: rgba(0, 255, 136, 0.2);
+            color: #00ff88;
+        }
+        
+        footer {
+            background: #0a0a0a;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+        
+        footer p {
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">ODS <span>Technologies</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="downloads.html">Downloads</a>
+            <a href="apis.html">API</a>
+            <a href="info.html">About</a>
+            <a href="license.html">License</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>API Reference</h1>
+        <p class="subtitle">Documentation for ODS Technologies APIs</p>
+
+        <div class="api-card">
+            <div class="api-header">
+                <span class="api-name">Authentication API</span>
+                <span class="status-badge active">Active</span>
+            </div>
+            <p class="api-description">
+                User authentication and authorization services for ODS Technologies platforms.
+            </p>
+            <div class="api-endpoint">GET /apis/auth.js</div>
+        </div>
+
+        <div class="api-card">
+            <div class="api-header">
+                <span class="api-name">ASC API</span>
+                <span class="status-badge active">Active</span>
+            </div>
+            <p class="api-description">
+                Application Source Code management and retrieval. Manage and access ODS software source code.
+            </p>
+            <div class="api-endpoint">GET /apis/asc.js</div>
+        </div>
+
+        <div class="api-card">
+            <div class="api-header">
+                <span class="api-name">Search API</span>
+                <span class="status-badge active">Active</span>
+            </div>
+            <p class="api-description">
+                Search functionality for ODS software, documentation, and resources.
+            </p>
+            <div class="api-endpoint">GET /apis/search.js</div>
+        </div>
+
+        <div class="api-card">
+            <div class="api-header">
+                <span class="api-name">Update API</span>
+                <span class="status-badge active">Active</span>
+            </div>
+            <p class="api-description">
+                Software update checking and delivery system for ODS products.
+            </p>
+            <div class="api-endpoint">GET /apis/update.js</div>
+        </div>
+
+        <p class="subtitle" style="margin-top: 40px;">
+            Full API documentation: <a href="apis/apis.json" style="color: #00d4ff;">apis.json</a>
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 ODS Technologies. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
